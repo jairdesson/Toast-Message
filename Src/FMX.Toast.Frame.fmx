@@ -1,0 +1,115 @@
+object FrameToast: TFrameToast
+  Size.Width = 300.000000000000000000
+  Size.Height = 60.000000000000000000
+  Size.PlatformDefault = False
+  object RetContent: TRectangle
+    Align = Contents
+    Fill.Color = claWhite
+    Size.Width = 300.000000000000000000
+    Size.Height = 60.000000000000000000
+    Size.PlatformDefault = False
+    Stroke.Kind = None
+    XRadius = 5.000000000000000000
+    YRadius = 5.000000000000000000
+    OnClick = RetContentClick
+    object LytText: TLayout
+      Align = Client
+      Size.Width = 185.000000000000000000
+      Size.Height = 60.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 0
+      object TxtTitle: TText
+        Anchors = [akLeft, akTop, akBottom]
+        AutoSize = True
+        HitTest = False
+        Position.X = 8.000000000000000000
+        Position.Y = 12.000000000000000000
+        Size.Width = 58.479167938232420000
+        Size.Height = 18.621093750000000000
+        Size.PlatformDefault = False
+        Text = 'Aten'#231#227'o'
+        TextSettings.Font.Size = 14.000000000000000000
+        TextSettings.Font.StyleExt = {00070000000000000004000000}
+        TextSettings.WordWrap = False
+        TextSettings.HorzAlign = Leading
+        TextSettings.VertAlign = Leading
+      end
+      object TxtMessage: TText
+        Anchors = [akLeft, akTop, akBottom]
+        AutoSize = True
+        HitTest = False
+        Position.X = 8.000000000000000000
+        Position.Y = 33.000000000000000000
+        Size.Width = 176.583663940429700000
+        Size.Height = 14.630859375000000000
+        Size.PlatformDefault = False
+        Text = 'Esse '#233' um exemplo de mensagem'
+        TextSettings.Font.Size = 11.000000000000000000
+        TextSettings.Font.StyleExt = {00070000000000000004000000}
+        TextSettings.FontColor = claGainsboro
+        TextSettings.WordWrap = False
+        TextSettings.HorzAlign = Leading
+        TextSettings.VertAlign = Leading
+      end
+    end
+    object LytClose: TLayout
+      Align = MostRight
+      Position.X = 250.000000000000000000
+      Size.Width = 50.000000000000000000
+      Size.Height = 60.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 2
+      object imgClose: TPath
+        Align = Center
+        HitTest = False
+        Size.Width = 36.000000000000000000
+        Size.Height = 36.000000000000000000
+        Size.PlatformDefault = False
+      end
+    end
+    object LytIcon: TLayout
+      Align = Left
+      Position.X = 15.000000000000000000
+      Size.Width = 50.000000000000000000
+      Size.Height = 60.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 1
+      object imgIcon: TPath
+        Align = Center
+        Data.Path = {
+          1600000000000000000050410000504101000000000030410000504101000000
+          000030410000E04001000000000050410000E040000000000000504100008841
+          0100000000003041000088410100000000003041000070410100000000005041
+          0000704100000000000040410000004002000000D544CF400000004002000000
+          00000040D544CF400200000000000040000040410200000000000040CB2E8C41
+          02000000D544CF400000B04102000000000040410000B04102000000CB2E8C41
+          0000B041020000000000B041CB2E8C41020000000000B0410000404102000000
+          0000B041D544CF4002000000CB2E8C4100000040020000000000404100000040
+          030000000000404100000040}
+        Fill.Color = xFFFFC021
+        HitTest = False
+        Size.Width = 36.000000000000000000
+        Size.Height = 36.000000000000000000
+        Size.PlatformDefault = False
+        Stroke.Kind = None
+      end
+    end
+    object RetLine: TRectangle
+      Align = MostLeft
+      Fill.Color = xFFFFC021
+      HitTest = False
+      Margins.Right = 10.000000000000000000
+      Size.Width = 5.000000000000000000
+      Size.Height = 60.000000000000000000
+      Size.PlatformDefault = False
+      Stroke.Kind = None
+    end
+    object ShadowEffect: TShadowEffect
+      Distance = 3.000000000000000000
+      Direction = 45.000000000000000000
+      Softness = 0.300000011920929000
+      Opacity = 0.600000023841857900
+      ShadowColor = claBlack
+    end
+  end
+end
