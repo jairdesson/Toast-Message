@@ -1,18 +1,17 @@
-program Toast_Message;
+Program Toast_Message;
 
-uses
+Uses
   System.StartUpCopy,
   FMX.Forms,
-  FMX.Toast.Frame in 'FMX.Toast.Frame.pas' {FrameToast: TFrame},
-  FMX.Toast.Types in 'FMX.Toast.Types.pas',
-  FMX.Toast in 'FMX.Toast.pas',
-  Unit_Teste in 'Unit_Teste.pas' {Form1};
+  FMX.Toast.Frame In 'FMX.Toast.Frame.pas' {FrameToast: TFrame} ,
+  FMX.Toast.Types In 'FMX.Toast.Types.pas',
+  FMX.Toast In 'FMX.Toast.pas' {$R *.res};
 
 {$R *.res}
 
-begin
+Begin
   Application.Initialize;
-  ReportMemoryLeaksOnShutdown:= True;
-  Application.CreateForm(TForm1, Form1);
+  ReportMemoryLeaksOnShutdown := True;
   Application.Run;
-end.
+
+End.

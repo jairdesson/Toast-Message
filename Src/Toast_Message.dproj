@@ -319,10 +319,8 @@
             <DesignClass>TFrame</DesignClass>
         </DCCReference>
         <DCCReference Include="FMX.Toast.Types.pas"/>
-        <DCCReference Include="FMX.Toast.pas"/>
-        <DCCReference Include="Unit_Teste.pas">
-            <Form>Form1</Form>
-            <FormType>fmx</FormType>
+        <DCCReference Include="FMX.Toast.pas">
+            <Form>$R *.res</Form>
         </DCCReference>
         <BuildConfiguration Include="Base">
             <Key>Base</Key>

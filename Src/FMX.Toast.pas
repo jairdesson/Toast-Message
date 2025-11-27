@@ -18,6 +18,7 @@ Type
     FMarginBottom: Single;
     FTitleColor: TAlphaColor;
     FMessageColor: TAlphaColor;
+    FTag: Integer;
     FDuration: Integer;
     FAnimation: TFloatAnimation;
     FFrame: TFrame;
@@ -39,6 +40,7 @@ Type
     Function TextColor(Const AColor: TAlphaColor): TToast;
     Function MessageColor(Const AColor: TAlphaColor): TToast;
     Function Colors(Const TitleColor, MessageColor: TAlphaColor): TToast;
+    Function Tag(Const ATag: Integer): TToast;
     Function Duration(Const ADuration: Integer): TToast;
     Procedure Warning(Const AMessage: String);
     Procedure Error(Const AMessage: String);
@@ -127,6 +129,7 @@ Begin
   FFrame := TFrameToast.Create(FOwner);
   FFrame.Align := FPosition;
   FFrame.Parent := FContent;
+  FFrame.Tag := FTag;
   FFrame.Name := FFrame.ClassName + MilliSecondOf(Now).ToString +
     Random(1000).ToString;
 
@@ -166,19 +169,19 @@ Begin
   IF Assigned(FAnimation) Then
   Begin
     FAnimation.Owner.RemoveComponent(FAnimation);
-    FAnimation.DisposeOf;
+    FreeAndNil(FAnimation);
   End;
 
   IF Assigned(FFrame) Then
   Begin
     FFrame.Owner.RemoveComponent(FFrame);
-    FFrame.DisposeOf;
+    FreeAndNil(FFrame);
   End;
 
   IF Assigned(FContent) Then
   Begin
     FContent.Owner.RemoveComponent(FContent);
-    FContent.DisposeOf;
+    FreeAndNil(FContent);
   End;
 
   FreeAndNil(FAnimation);
@@ -249,6 +252,12 @@ Begin
   FType := TToastType.Success;
   FMessage := AMessage;
   Self.Show;
+End;
+
+Function TToast.Tag(Const ATag: Integer): TToast;
+Begin
+  FTag := ATag;
+  Result := Self;
 End;
 
 // Cor do Título da Mensagem
